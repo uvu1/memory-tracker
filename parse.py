@@ -2,8 +2,6 @@ from typing import Optional, Tuple
 import sys
 from utils import now_ms
 
-
-
 def parse_answer_and_confidence(text: str) -> Optional[Tuple[str, int]]:
     text = text.replace("＠", "@")
     if "@" not in text:

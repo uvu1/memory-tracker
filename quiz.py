@@ -1,7 +1,7 @@
 from typing import Tuple
 from database import get_random_item, get_last_answered_at_ms, insert_attempt
-from parse import normalize_text, parse_answer_and_confidence, read_line_with_metrics
-from utils import now_ms
+from parse import parse_answer_and_confidence, read_line_with_metrics
+from utils import now_ms, normalize_text
 
 def ask_user_judge_correct() -> int:
     while True:
